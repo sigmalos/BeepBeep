@@ -1,0 +1,25 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- 运行时生成的文件 ----
+# 每次测距的结果记录（实验数据，需要时可手动 git add -f 提交）
+logs/
+# analyze.py 生成的图表
+figures/
+# 设备相关的校准常数，每对设备不同
+calib.json
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# VS Code Copilot 扩展自动生成的本地运行时文件
+.github/modernize/
